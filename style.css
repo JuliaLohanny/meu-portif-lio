@@ -1,0 +1,132 @@
+/* ======= RESET E BASE ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a0000, #3b0000);
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* ======= HEADER ======= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.3);
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+li {
+    list-style: none;
+}
+
+li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+li a:hover {
+    color: #ff4e4e;
+    transform: translateY(-3px);
+}
+
+/* ======= IMAGENS ======= */
+img {
+    width: 260px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+    transition: 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+}
+
+/* ======= SEÇÕES ======= */
+.secao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* ======= SOBRE ======= */
+.sobre {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 60px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ======= PROJETOS ======= */
+.projetos {
+    margin-top: 20px;
+    padding: 40px 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.card-projeto {
+    width: 280px;
+    background: #111;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.card-projeto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+}
+
+/* ======= CONTATOS ======= */
+.contatos {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 50px 20px;
+}
+
+.contatos a {
+    color: #ff4e4e;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.contatos a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px #ff4e4e;
+}
+
+
+
+
+
+
+
+
+
+
